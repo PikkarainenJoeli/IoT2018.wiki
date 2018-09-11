@@ -1,0 +1,1 @@
+# Github- sivu kurssille TTIW0200.8S0V0 IoT järjestelmän toteutus. 
