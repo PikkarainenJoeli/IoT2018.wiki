@@ -5,8 +5,9 @@
 
 ## vko 37
 
-| -   | VKO 36 | VKO n |
+| -   | VKO 36 | VKO 37 | VKO 38
 |-----|:------:|----:  |
-| Joeli| 2h suunnittelu 2h wikin kirjoitus|
+| Joeli|
+2h suunnittelu 2h wikin kirjoitus|
  ... |
 
