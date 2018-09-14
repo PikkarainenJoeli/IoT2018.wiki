@@ -2,16 +2,16 @@
 
 ## Joeli Pikkarainen
 h8897@student.jamk.fi
-- rooli
+- koodi 
 
 ## Eerik Tiirikka
--
-- rooli
+- koodi
+- verkko
 
 ## Kari Vesamäki
--
-- rooli
+- koodi
+- verkko
 
 ## Marko Heimonen
--
-- rooli
+- koodi
+- verkko
