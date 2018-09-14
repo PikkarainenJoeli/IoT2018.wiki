@@ -20,7 +20,7 @@ https://learn.adafruit.com/adafruit-hmc5883l-breakout-triple-axis-magnetometer-c
 # Smart Mirror
 
 ## Raspi
-Linkki:
+Koululta?
 
 ## Näyttö
 Koululta ?
