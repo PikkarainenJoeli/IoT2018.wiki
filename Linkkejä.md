@@ -19,4 +19,27 @@ https://learn.adafruit.com/adafruit-hmc5883l-breakout-triple-axis-magnetometer-c
 
 # Smart Mirror
 
-# 
+## Raspi
+Linkki:
+
+## Näyttö
+Koululta ?
+
+## 2-way mirror
+1. Pleksi + kalvo
+Linkki:
+
+2. Tilataan valmis
+Linkki:
+
+## Ruuvitagi
+Koululta vai tilataan?
+
+## Liiketunnistin
+Linkki:
+
+## Palvelin
+Koulun kone
+
+
+
