@@ -3,9 +3,15 @@
 - 2h suunnittelu
 - 2h wikin kirjoutus
 
-## vko 37
+## Vko 37
+- 2h komponenttien 
 
-| -   | VKO 36 | VKO 37 | VKO 38 | TOTAL |
+# Nimi
+
+## Vko n
+- kauan, mitä tein
+
+| Nimi/Vko   | 36 | 37 | 38 | TOTAL |
 |-----|:------:|:----:|------:|-----:|
 | Joeli| 4h | 4h | ... | ... |
 
