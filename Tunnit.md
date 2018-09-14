@@ -7,7 +7,6 @@
 
 | -   | VKO 36 | VKO n |
 |-----|:------:|----:  |
-| Joeli| 2h suunnittelu 
-  2h wikin kirjoitus
-| ... |
+| Joeli| 2h suunnittelu 2h wikin kirjoitus|
+ ... |
 
