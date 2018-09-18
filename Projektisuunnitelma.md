@@ -13,4 +13,18 @@ Tavoitteena on pystyä saamaan reaaliaikaista dataa sensoreilta ja lähettää n
 
 ## 1.3 Lyhenteet ja termit
 
-## 
+## 2 Kehitysympäristö
+
+# 2.1 Ohjelmointikielet
+
+- C++ v.
+
+# 2.2 IDE
+
+- QtCreator v.
+
+# 2.3 Kehityskone
+
+- Windows/ Ubuntu?
+
+# 2.4 Muut työkalut
