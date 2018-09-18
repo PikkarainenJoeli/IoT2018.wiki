@@ -2,7 +2,7 @@
 # 1 Projektin kuvaus
 
 Tässä dokumentissa kuvataan JAMK- IT:n TTIW0200.8S0V0 IoT järjestelmän toteutus kurssin projektisuunnitelma.
-Projektin aiheena on tehdä SmartMirror- peili, johon liitettäisiin muutamia sensoreita ja niistä saatu data esitettäisiin peilin käyttöliittymässä.
+Projektin aiheena on tehdä MagicMirror- peili, johon liitettäisiin muutamia sensoreita ja niistä saatu data esitettäisiin peilin käyttöliittymässä.
 
 
 ## 1.1 Tausta ja lähtökohdat
