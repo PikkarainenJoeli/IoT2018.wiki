@@ -15,6 +15,8 @@ Tavoitteena on pystyä saamaan reaaliaikaista dataa sensoreilta ja lähettää n
 
 # 2 Kehitysympäristö
 
+Tässä kappaleessa tarkennetaan projektissa käytettävä kehitysympäristö ja tarvittavat työkalut.
+
 ## 2.1 Ohjelmointikielet
 
 - C++ v.
