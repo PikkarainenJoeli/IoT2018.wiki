@@ -21,4 +21,4 @@ Right- click: **Settings**
 
 # QtCreator
 
-##
+## 3.0.5
