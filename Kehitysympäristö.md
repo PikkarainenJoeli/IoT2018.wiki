@@ -9,7 +9,7 @@ Oracle VM VirtualBox Manager:
 Type: Linux
 Version: Ubuntu 64
 
-Create a virtual hard disk now
+Create a virtual hard disk now (Reserve atleast 100GB)
 
 ### 2 
 Right- click: **Settings**   
@@ -17,8 +17,9 @@ Right- click: **Settings**
 **Controller: IDE**   
 **Optical Drive:** **Choose virtual optical disk drive**   
 
-**Start**
+**Start** and install
 
 # QtCreator
 
-## 3.0.5
+## QMake version 3.1
+## QT version 5.9.1
