@@ -14,7 +14,7 @@ Create a virtual hard disk now
 Right- click
 **Settings**
 **Storage** 
-**Controller: IDE
+**Controller: IDE**
     **Optical Drive:**
           **Choose virtual optical disk drive**
 
