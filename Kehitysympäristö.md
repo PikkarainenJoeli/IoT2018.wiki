@@ -31,7 +31,7 @@ Install g++
 `sudo apt-get install g++`
 
 Install build-essentials
-`sudo apt-get install essential`
+`sudo apt-get install build-essential`
 
 TODO: Test cross compiling to Raspberry
 https://www.ics.com/blog/configuring-qt-creator-raspberry-pi
