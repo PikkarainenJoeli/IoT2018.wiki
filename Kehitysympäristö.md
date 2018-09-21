@@ -15,7 +15,7 @@ Create a virtual hard disk now (Reserve atleast 100GB)
 Right- click: **Settings**   
 **Storage**   
 **Controller: IDE**   
-**Optical Drive:** **Choose virtual optical disk drive**   
+**Optical Drive:** **Choose virtual optical disk drive** (the downloaded .iso file)  
 
 **Start** and install
 
