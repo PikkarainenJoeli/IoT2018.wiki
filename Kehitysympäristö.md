@@ -12,12 +12,10 @@ Version: Ubuntu 64
 Create a virtual hard disk now
 
 ### 2 
-Right- click
-**Settings**   
+Right- click: **Settings**   
 **Storage**   
 **Controller: IDE**   
-**Optical Drive:**   
-**Choose virtual optical disk drive**   
+**Optical Drive:** **Choose virtual optical disk drive**   
 
 **Start**
 
