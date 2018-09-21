@@ -23,3 +23,14 @@ Right- click: **Settings**
 
 ## QMake version 3.1
 ## QT version 5.9.1
+## Dependencies
+Install GCC Compiler
+`sudo apt-get install gcc`
+
+Install g++
+`sudo apt-get install g++`
+
+Install build-essentials
+`sudo apt-get install essential`
+
+
