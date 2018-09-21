@@ -20,7 +20,7 @@ Right- click: **Settings**
 **Start** and install
 
 # QtCreator
-
+https://www.qt.io/download
 ## QMake version 3.1
 ## QT version 5.9.1
 ## Dependencies
