@@ -33,6 +33,9 @@ Install g++
 Install build-essentials
 `sudo apt-get install build-essential`
 
+Python
+sudo apt install python
+
 TODO: Test cross compiling to Raspberry
 https://www.ics.com/blog/configuring-qt-creator-raspberry-pi
 
