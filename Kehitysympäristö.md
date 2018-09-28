@@ -34,7 +34,7 @@ Install build-essentials
 `sudo apt-get install build-essential`
 
 TODO: Test cross compiling to Raspberry
-https://www.ics.com/blog/configuring-qt-creator-raspberry-pi¨
+https://www.ics.com/blog/configuring-qt-creator-raspberry-pi
 
 https://wiki.qt.io/RaspberryPi2EGLFS
 
