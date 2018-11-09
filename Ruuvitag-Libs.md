@@ -1,1 +1,1 @@
-`pip install ruuvitag_sensor`
+`pip3 install ruuvitag_sensor`
