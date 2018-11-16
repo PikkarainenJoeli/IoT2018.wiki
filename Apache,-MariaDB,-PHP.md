@@ -40,7 +40,7 @@ Poista tietokannan oletusarvot ja testikanta
 
 Anna pi:lle oikeudet tietokantaan
 
-`mysql –u root –p`
+`sudo mysql –p`
 
 `GRANT ALL PRIVILEGES ON * . * TO  'pi'@'192.168.45.%' IDENTIFIED BY  '<kannan salasana>' WITH GRANT OPTION MAX_QUERIES_PER_HOUR 0 MAX_CONNECTIONS_PER_HOUR 0 MAX_UPDATES_PER_HOUR 0 MAX_USER_CONNECTIONS 0 ;`
 
