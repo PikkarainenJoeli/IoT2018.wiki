@@ -56,6 +56,10 @@ Salli tietokantaan pääsy verkosta
 
 Kommentoi kohta: bind-address = 127.0.0.1
 
+Lisää palomuuriin sääntö
+
+`sudo iptables -I INPUT 1 -p tcp --dport 3306 -j ACCEPT`
+
 Käynnistä tietokantapalvelu uudelleen
 
 `sudo systemctl restart mariadb.service`
