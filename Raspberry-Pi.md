@@ -2,7 +2,7 @@ Asenna Pi:lle seuraavat komponentit
 
 `sudo apt-get update -y`
 
-`sudo apt-get ugrade -y`
+`sudo apt-get upgrade -y`
 
 `sudo apt-get install python3-dev python3-psutil -y`
 
